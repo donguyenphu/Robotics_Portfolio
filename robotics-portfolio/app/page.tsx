@@ -83,7 +83,7 @@ export default function Home() {
                   {[
                     { value: "2", label: "Projects" },
                     { value: "12", label: "Skills" },
-                    { value: "None", label: "GPA" },
+                    { value: "3.83", label: "GPA" },
                   ].map((stat) => (
                     <div key={stat.label} className="m-auto rounded-[1.75rem] border border-white/10 bg-[#08101f]/90 px-6 py-8 text-center shadow-[0_15px_60px_rgba(15,23,42,0.25)]">
                       <p className="text-5xl font-semibold text-white">{stat.value}</p>
@@ -126,7 +126,7 @@ export default function Home() {
                     <p className="text-lg font-semibold text-white">Duration: 2026 - 2030</p>
                   </div>
                   <div className="rounded-2xl bg-white/5 px-4 py-4">
-                    <p className="text-lg font-semibold text-white">GPA: None</p>
+                    <p className="text-lg font-semibold text-white">GPA: 3.83</p>
                   </div>
                 </div>
               </div>

@@ -25,9 +25,23 @@ export const projectPosts: PostEntry[] = [
     skills: ["3D Modeling", "2D Design", "Brainstorming", "Researching"],
     category: "project",
     href: "/projects/ftc-2025-2026-offseason-robot",
-    date: "01/2026-05/2026",
+    date: "01/2026-10/2026",
     status: "Finished",
   },
+  {
+    id: "piezoelectric-energy-harvesting",
+    title: "Piezoelectric Energy Harvesting",
+    summary: "An undergraduate engineering research project investigating the frequency-dependent electromechanical response of a <strong>piezoelectric ceramic–brass disc</strong> through <strong>analytical modeling, experimental characterization, and numerical validation.</strong>",
+    description:
+      "Designed and built an end-to-end autonomous warehouse robot with ROS navigation, sensor fusion, and embedded control. The project includes path planning, object detection, and hardware/software integration for reliable indoor mobility.",
+    image:
+      "p2/Piezoelectric-Energy-Harvesting-Full.png",
+    skills: ["3D Modeling", "PyVISA", "Numpy", "Data Analysis", "Scientific Computing", "Python"],
+    category: "project",
+    href: "/projects/piezoelectric-energy-harvesting",
+    date: "10/2026-12/2026",
+    status: "Finished",
+  }
   // {
   //   id: "3-axis-chassis-module",
   //   title: "3 Axis Chassis Module",
@@ -53,7 +67,7 @@ export const competitionPosts: PostEntry[] = [
       "Competed in a robotics competition to develop a robust autonomous system under tight timelines. The solution combined state estimation, ROS messaging, simulation testing, and a strong focus on reliability and team collaboration.",
     image:
       "c1/Logo.png",
-    skills: ["Autonomous programming", "Teleoperate programming", "Java programming", "3D Modeling", "Teamwork"],
+    skills: ["Autonomous programming", "Teleoperate programming", "Java", "3D Modeling", "Object-Oriented Programming"],
     category: "competition",
     href: "/competitions/first-tech-challenge-25-26",
     date: "09/2025-01/2026",
