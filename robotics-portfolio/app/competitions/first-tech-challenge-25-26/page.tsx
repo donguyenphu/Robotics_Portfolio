@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import PreviewableImage from "@/components/PreviewableImage";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { competitionPosts } from "@/data/posts";
@@ -52,11 +53,11 @@ export default function FirstTechChallenge2526() {
               </p>
             </div>
             <div className="w-[30%]">
-              <img className="w-full h-full object-cover rounded-[15px]" src="/c1/RedflameTeam.png" alt="Team Image" />
+              <PreviewableImage className="w-full h-full object-cover rounded-[15px]" src="/c1/RedflameTeam.png" alt="Team Image" />
             </div>
           </div>
           <div className="p-3">
-            <img className="w-full h-full object-cover rounded-[15px]" src="/c1/Birdwatch.png" alt="Team Image" />
+            <PreviewableImage className="w-full h-full object-cover rounded-[15px]" src="/c1/Birdwatch.png" alt="Team Image" />
           </div>
           <h6 className="text-md font-bold text-center">
             Data from

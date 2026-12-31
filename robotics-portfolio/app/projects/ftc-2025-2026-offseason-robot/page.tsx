@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import PreviewableImage from "@/components/PreviewableImage";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { projectPosts } from "@/data/posts";
@@ -92,7 +93,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               </p>
             </div>
             <div className="w-[30%]">
-              <img src="/p1/Chassis.png" className="w-full h-auto object-cover rounded-[10px]" />
+              <PreviewableImage src="/p1/Chassis.png" className="w-full h-auto object-cover rounded-[10px]" />
             </div>
           </div>
           <p className="mt-4 text-lg leading-8 text-white">2. Intake</p>
@@ -130,10 +131,10 @@ export default function FirstTechChallenge2526OffseasonRobot() {
             </div>
             <div className="flex gap-4 space-y-3 w-[70%] items-center">
               <div>
-                <img src="/p1/Ramp.PNG" className="w-full h-auto object-cover rounded-[10px]" />
+                <PreviewableImage src="/p1/Ramp.PNG" className="w-full h-auto object-cover rounded-[10px]" />
               </div>
               <div>
-                <img src="/p1/Gate.png" className="w-full h-auto object-cover rounded-[10px]" />
+                <PreviewableImage src="/p1/Gate.png" className="w-full h-auto object-cover rounded-[10px]" />
               </div>
             </div>
           </div>
@@ -152,10 +153,10 @@ export default function FirstTechChallenge2526OffseasonRobot() {
             </div>
             <div className="w-[25%] space-y-2">
               <div className="w-full h-[80%]">
-                <img src="/p1/Pinpoint.png" className="w-full h-full object-cover rounded-[10px]" />
+                <PreviewableImage src="/p1/Pinpoint.png" className="w-full h-full object-cover rounded-[10px]" />
               </div>
               <div className="w-full h-[20%]">
-                <img src="/p1/Turret.png" className="w-full h-full object-cover rounded-[10px]" />
+                <PreviewableImage src="/p1/Turret.png" className="w-full h-full object-cover rounded-[10px]" />
               </div>
             </div>
           </div>
@@ -174,10 +175,10 @@ export default function FirstTechChallenge2526OffseasonRobot() {
             </div>
             <div className="flex gap-4 w-[50%] space-y-2 items-center">
               <div className="w-full h-[80%]">
-                <img src="/p1/Angle.png" className="w-full h-full object-cover rounded-[10px]" />
+                <PreviewableImage src="/p1/Angle.png" className="w-full h-full object-cover rounded-[10px]" />
               </div>
               <div className="w-full h-[20%]">
-                <img src="/p1/ShooterMotor.png" className="w-full h-full object-cover rounded-[10px]" />
+                <PreviewableImage src="/p1/ShooterMotor.png" className="w-full h-full object-cover rounded-[10px]" />
               </div>
             </div>
           </div>
@@ -211,7 +212,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               </p>
             </div>
             <div className="w-[25%]">
-              <img src="/p1/TPU.PNG" className="w-full aspect-[3/2] object-cover rounded-[10px]" />
+              <PreviewableImage src="/p1/TPU.PNG" className="w-full aspect-[3/2] object-cover rounded-[10px]" />
             </div>
           </div>
           <div className="flex gap-4 mt-4 items-center">
@@ -221,7 +222,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               </p>
             </div>
             <div className="w-[40%]">
-              <img src="/p1/TPU_Direction.png" className="w-full h-auto object-cover rounded-[10px]" />
+              <PreviewableImage src="/p1/TPU_Direction.png" className="w-full h-auto object-cover rounded-[10px]" />
             </div>
           </div>
           <div className="flex gap-4 mt-4 items-center">
@@ -232,7 +233,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               </p>
             </div>
             <div className="w-[30%]">
-              <img src="/p1/Vectored.png" className="w-full h-auto object-cover rounded-[10px]" />
+              <PreviewableImage src="/p1/Vectored.png" className="w-full h-auto object-cover rounded-[10px]" />
             </div>
           </div>
           <p className="mt-2 text-lg leading-8 text-white">2. Transfer</p>
@@ -242,7 +243,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               <p className="text-lg leading-8 text-zinc-300">I decided to make a tassels transfering layer because of the <strong className="text-cyan-300">flexibility</strong> and <strong className="text-cyan-300">passively gripping</strong> of 3 rubber stick each tassel</p>
             </div>
             <div className="w-[30%]">
-              <img src="/p1/Tassels.png" className="w-full h-auto aspect-[40/21] object-cover rounded-[10px]" />
+              <PreviewableImage src="/p1/Tassels.png" className="w-full h-auto aspect-[40/21] object-cover rounded-[10px]" />
             </div>
           </div>
           <p className="text-lg leading-8 text-zinc-300">● Layer 2</p>
@@ -251,7 +252,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               <p className="text-lg leading-8 text-zinc-300">With the same structure as the vectored + TPU wheel intake, I make side transfer as helical gear to <strong className="text-cyan-300">redirect</strong> the ball to the center and spur gear to <strong className="text-cyan-300">directly transfer</strong> to the shooter</p>
             </div>
             <div className="w-[30%]">
-              <img src="/p1/Helical.png" className="w-full h-auto object-cover rounded-[10px]" />
+              <PreviewableImage src="/p1/Helical.png" className="w-full h-auto object-cover rounded-[10px]" />
             </div>
           </div>
           <p className="mt-2 text-lg leading-8 text-white">3. Turret</p>
@@ -291,7 +292,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               <p className="mt-2 text-lg leading-8 text-zinc-300">However, with <strong className="text-cyan-300">limited angle</strong> and <strong className="text-cyan-300">angle loss</strong> from ball colliding without remodifying, I switched to a new version</p>
             </div>
             <div className="w-[30%] flex justify-center">
-              <img src="/p1/Shooter_V2.png" className="w-[90%] rounded-[10px]" />
+              <PreviewableImage src="/p1/Shooter_V2.png" className="w-[90%] rounded-[10px]" />
             </div>
           </div>
           <strong><p className="mt-4 text-lg leading-8 text-zinc-300">Version 3: I optimized the version from V2 disadvantages to:</p></strong>
@@ -318,10 +319,10 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               </p>
               <div className="w-full flex gap-5 justify-center items-center my-3">
                 <div className="w-[62%] m-auto">
-                  <img src="/p1/Shooter V3.1 2D.png" className="w-full h-auto rounded-[10px] rounded-[10px]" />
+                  <PreviewableImage src="/p1/Shooter V3.1 2D.png" className="w-full h-auto rounded-[10px] rounded-[10px]" />
                 </div>
                 <div className="w-[38%]">
-                  <img src="/p1/Shooter_V3.png" className="w-full h-auto rounded-[10px] rounded-[10px]" />
+                  <PreviewableImage src="/p1/Shooter_V3.png" className="w-full h-auto rounded-[10px] rounded-[10px]" />
                 </div>
               </div>
             </div>
@@ -339,10 +340,10 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               </p>
               <div className="w-full flex gap-5 justify-center items-center my-3">
                 <div className="w-[59%] m-auto">
-                  <img src="/p1/Shooter V3.2 2D.png" className="w-full h-auto rounded-[10px]" />
+                  <PreviewableImage src="/p1/Shooter V3.2 2D.png" className="w-full h-auto rounded-[10px]" />
                 </div>
                 <div className="w-[41%]">
-                  <img src="/p1/Shooter_V3_2.png" className="w-full h-auto rounded-[10px]" />
+                  <PreviewableImage src="/p1/Shooter_V3_2.png" className="w-full h-auto rounded-[10px]" />
                 </div>
               </div>
             </div>
@@ -356,10 +357,10 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               </p>
               <div className="w-full flex gap-5 justify-center items-center my-3">
                 <div className="w-[62%] m-auto">
-                  <img src="/p1/Shooter V3.3 2D.png" className="w-full h-auto rounded-[10px] rounded-[10px]" />
+                  <PreviewableImage src="/p1/Shooter V3.3 2D.png" className="w-full h-auto rounded-[10px] rounded-[10px]" />
                 </div>
                 <div className="w-[38%]">
-                  <img src="/p1/Shooter_V3_3.png" className="w-full h-auto rounded-[10px] rounded-[10px]" />
+                  <PreviewableImage src="/p1/Shooter_V3_3.png" className="w-full h-auto rounded-[10px] rounded-[10px]" />
                 </div>
               </div>
             </div>
@@ -375,7 +376,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               <p className="mt-2 text-lg leading-8 text-zinc-300">With maximum stall torque of <strong className="text-cyan-300">2.47 (N.m)</strong> at 7.4 (V) &rarr; this choice is not possible</p>
             </div>
             <div className="w-[20%]">
-              <img src="/p1/V1_Servo.png" className="w-full h-auto object-cover rounded-[10px]" />
+              <PreviewableImage src="/p1/V1_Servo.png" className="w-full h-auto object-cover rounded-[10px]" />
             </div>
           </div>
           <p className="mt-2 text-lg leading-8 text-zinc-300"><strong>Option 2: Shark-2 Servo</strong></p>
@@ -387,7 +388,7 @@ export default function FirstTechChallenge2526OffseasonRobot() {
               <p className="mt-2 text-lg leading-8 text-zinc-300">With minimum stall torque of <strong className="text-cyan-300">6.67 (N.m)</strong> at 6.0-7.4 (v) &rarr; this choice is accepted</p>
             </div>
             <div className="w-[20%]">
-              <img src="/p1/V2_Servo.png" className="w-full h-auto object-cover rounded-[10px]" />
+              <PreviewableImage src="/p1/V2_Servo.png" className="w-full h-auto object-cover rounded-[10px]" />
             </div>
           </div>
           {/* V */}

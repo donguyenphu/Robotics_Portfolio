@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import PreviewableImage from "@/components/PreviewableImage";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { getCompetitionPosts } from "@/data/posts";
@@ -18,12 +19,12 @@ export default function CompetitionsPage() {
               className="group overflow-hidden rounded-[2rem] border border-white/10 bg-[#08101f]/80 shadow-[0_20px_80px_rgba(79,70,229,0.12)] transition hover:-translate-y-1 hover:border-fuchsia-300/20"
             >
               <div className="relative h-64 overflow-hidden bg-slate-900">
-                <img
+                <PreviewableImage
                   src={post.image}
                   alt={post.title}
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#02040b]/90 via-transparent to-transparent" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#02040b]/90 via-transparent to-transparent" />
               </div>
               <div className="space-y-4 p-8">
                 <div className="flex items-center justify-between gap-4">
